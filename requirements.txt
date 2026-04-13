@@ -1,0 +1,10 @@
+streamlit
+python-dotenv
+supabase
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+openai
+pypdf
+tiktoken
